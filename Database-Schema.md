@@ -1,0 +1,104 @@
+## Users
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| username        | string    | not null, unique      |
+| hashedPassword | string    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Recipes
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| title           | string    | not null      |
+| image           | string    | not null              |
+| author          | string    | not null              |
+| categoryId      | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `categoryId` references `Categories` table
+
+## Ingredients
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name           | string    | not null, unique      |
+| measurementUnit     | string    | not null              |
+| amount    | string    | not null     |
+| recipeId           | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+* `recipeId` references `Recipes` table
+
+
+## Instructions
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| specification           | string    | not null      |
+| recipeId    | int    | not null      |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `recipeId` references `Recipes` table
+
+## Boards
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name           | string    | not null      |
+| userId     | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `userId` references `Users` table
+
+## RecipesOnBoards (JOIN)
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| recipeId        | int       | not null      |
+| boardId         | int       | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `recipeId` references `Recipes` table
+* `boardId` references `Boards` table
+
+
+## Reviews
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| reviewText      | string    | not null              |
+| recipeId     | int    | not null                    |
+| userId     | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `userId` references `Users` table
+* `recipeId` references `Recipes` table
+
+## Ratings
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| value           | int    | not null      |
+| recipeId     | int    | not null              |
+| userId     | int    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* `userId` references `Users` table
+* `recipeId` references `Recipes` table
+
+## Categories
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| name           | string    | not null, unique      |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+

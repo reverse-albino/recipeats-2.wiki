@@ -10,7 +10,6 @@
 
 # 2. Recipe
   * All users can view a recipe, which has a title, picture, ingredients, instructions, ratings, category, and reviews. 
-  * Logged In users can add a status indicating whether or not they have made that recipe (want to make, has made)
   * Logged in users can add recipes to their recipe board.
   * All users can view popular recipes, rate a recipe, and review a recipe.
 

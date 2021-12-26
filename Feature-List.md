@@ -33,7 +33,7 @@
   * Link to Wiki docs
  
 # Bonus
-  ## 1. Searching Recipes
-    * Any user can search for recipes by title or keywords
-  ## 2. Recommending Recipes
-    * Logged in users are directed to their profile page which displays their recommended recipes (based on users reviews and interests), recipe  of the day (?), feed (random recipes/recipes they might like).
+## 1. Searching Recipes
+  * Any user can search for recipes by title or keywords
+## 2. Recommending Recipes
+  * Logged in users are directed to their profile page which displays their recommended recipes (based on users reviews and interests), recipe  of the day (?), feed (random recipes/recipes they might like).

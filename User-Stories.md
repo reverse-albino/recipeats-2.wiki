@@ -80,7 +80,7 @@
 
 
   ## Boards Page ('/boards')
-       - [ ] As a logged in user, I want to be able to view all my boards
+   - [ ] As a logged in user, I want to be able to view all my boards
        - [ ] As a logged in user, I want to be able to create a recipe board where I can add recipes I'm interested in
        - [ ] As a logged in user, I want to be able to remove boards
        - [ ] As a logged in user, I want to be able to select a board and be redirected to that specific board page, where I can view all the recipes in that board
